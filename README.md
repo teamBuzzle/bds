@@ -1,5 +1,13 @@
 # BDS (Buzzle Design System)
 
+> [!CAUTION]
+> **지원 종료 (Deprecated) — 2026-11-29**
+>
+> BDS는 더 이상 개발·유지보수하지 않습니다. 새 프로젝트에 쓰지 마세요.
+> 버그 수정·보안 패치·새 버전이 나오지 않으며, 이슈와 PR은 받지 않습니다.
+> npm 패키지 `@buzzle/bds`도 지원 종료로 표시되어 있습니다. 저장소는 기록용으로 읽기 전용 보관합니다.
+
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/STREACT/bds/main/public/logoWhite.svg" />
